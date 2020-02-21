@@ -3,7 +3,7 @@
 This page will be uploaded everytime, for every version will be released.
 
 ***
-(for BlackJack beta 0.3)
+(for BlackJack beta 0.3) <br>
 After you have compiled the source code, you have to choose between 
  - 1: for multiplayer
  - 2: for singleplayer (play vs A.I.)
