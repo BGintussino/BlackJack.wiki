@@ -7,8 +7,9 @@ This page will be uploaded every time, for every beta version released.
 After you have compiled the file, the game will immediately start, asking you how many players play the game (from a minimum of 2 to a max of 5).
 
 The main menu is removed, because the SinglePlayer mode has been removed.
-There's again the issue about the "over-21-score", that's if someone goes over 21, the entire game will be stopped, but this will be fixed soon.
+There's again the issue about the "over-21-score", that's if someone goes over 21, the entire game will be stopped, but this will be fixed soon. But now, there are not five rounds, like we have always made, but the game will end until all the players don't pick up a card, and maybe it's better, because there is more competitiveness between the players, without having any limit.
 Also, the cover card is removed, for questions of coding, but this also will be put again soon.
+
 
 
 ***
